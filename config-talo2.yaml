@@ -1,0 +1,11 @@
+device_id: talo2
+connection_string_env: TALO2_CONNECTION_STRING
+db_path: buffer-talo2.db
+interval_seconds: 60
+send_timeout_seconds: 30
+price_url: https://api.porssisahko.net/v1/latest-prices.json
+price_limit_cents: 15.0
+target_temp: 21.0
+rooms:
+  - olohuone
+  - keittio

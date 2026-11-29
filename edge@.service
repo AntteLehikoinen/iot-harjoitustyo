@@ -1,0 +1,15 @@
+[Unit]
+Description=IoT edge (%i)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=antte
+WorkingDirectory=/home/antte/edge
+ExecStart=/home/antte/edge/venv/bin/python main.py config-%i.yaml
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
