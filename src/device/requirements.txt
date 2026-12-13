@@ -1,0 +1,4 @@
+azure-iot-device
+requests
+python-dotenv
+PyYAML

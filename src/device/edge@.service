@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 User=antte
-WorkingDirectory=/home/antte/edge
+WorkingDirectory=/home/antte/edge/src/device
 ExecStart=/home/antte/edge/venv/bin/python main.py config-%i.yaml
 Restart=always
 RestartSec=5
